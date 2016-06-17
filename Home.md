@@ -1,4 +1,4 @@
-## Go-example에 사용된 각정 정보를 기록
+**Go-example에 사용된 각정 정보를 기록**
 
 
 ## Editor
