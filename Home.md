@@ -1,11 +1,9 @@
-## Go언어 관련 정보
-Go언어와 Atom관련 정보를 정리
+## Go project에 사용된 정보
+프로젝트에 사용된 각정 정보를 기록
 
 
-### Editor에 사용된 go plugin
-* go-plus- [go-plus](https://github.com/joefitzgerald/go-plus)
-> go-plus로 go에 필요한 플러그인이 한번에 설치됨
-
-* delve - [go debuger](https://github.com/derekparker/delve/blob/master/Documentation/installation/osx/install.md) ||
-[설치 관련 유투부 영상] (https://www.youtube.com/watch?v=4K2bDLzYiAQ)
-> go debugging시 필수 플러그인 
+## Editor
+```
+프로젝트에 사용된 에디터및 에디터에 플러그인 정보
+```
+* Atom Editor [바로가기](https://github.com/capkum/GO-example/wiki/Atom-Editor)
