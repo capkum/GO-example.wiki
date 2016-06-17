@@ -10,9 +10,6 @@
 
 ## History Comment
 ```
-공부한 내용의 중요내요을 정리
-커밋과 관련없이 소스 폴더기준으로 정리
-ex) 작성날짜 - 폴더명 =>  2016.02.16 - http
+작성한 내용의 중요내용을 정리
 ```
-* History comment
-* 2016.06.17 - command
+* [2016.06.17 - command](https://github.com/capkum/GO-example/wiki/History-comment)
