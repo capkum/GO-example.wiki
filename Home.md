@@ -11,4 +11,4 @@
 ```
 작성한 내용의 중요 내용을 정리
 ```
-* [example](https://github.com/capkum/GO-example/wiki/History-comment)
+* [example](https://github.com/capkum/GO-example/wiki/Example-List)
