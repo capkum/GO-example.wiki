@@ -7,8 +7,8 @@
 ```
 * Atom Editor [바로가기](https://github.com/capkum/GO-example/wiki/Atom-Editor)
 
-## History Comment
+## Example list
 ```
 작성한 내용의 중요 내용을 정리
 ```
-* [command](https://github.com/capkum/GO-example/wiki/History-comment)
+* [example](https://github.com/capkum/GO-example/wiki/History-comment)
